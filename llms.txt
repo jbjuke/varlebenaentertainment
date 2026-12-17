@@ -6,10 +6,13 @@
 - [Home](https://varlebenaentertainment.com/): Company overview and featured titles.
 - [Authors](https://varlebenaentertainment.com/authors.html): JB Juke and DeAnna Kaye Fields.
 - [Books and series](https://varlebenaentertainment.com/books.html): Catalog, planned releases and official book links.
-- [Publishing](https://varlebenaentertainment.com/publishing.html): Print and ebook publication planning, ISBNs, distribution and launch planning.
+- [Publishing](https://varlebenaentertainment.com/publishing.html): Formatting, assisted publishing packages and word count calculator.
 - [Audiobooks](https://varlebenaentertainment.com/audio.html): Narration, recording, editing, proof-listening, mastering and delivery. Rates and turnaround depend on scope.
 - [Contact](https://varlebenaentertainment.com/contact.html): Project inquiries.
 - [The Pages Between Us](https://varlebenaentertainment.com/newsletter.html): Author newsletter.
+
+- [About](https://varlebenaentertainment.com/about.html)
+- [Publishing opportunities](https://varlebenaentertainment.com/opportunities.html)
 
 ## Featured authors and books
 - [JB Juke](https://authorjbjuke.com/): Wen Rising; The Cardinal Patrons trilogy (The Patrons, The Accord, The Prophecy); collaborative fiction.
